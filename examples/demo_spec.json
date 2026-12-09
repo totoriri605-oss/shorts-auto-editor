@@ -1,0 +1,21 @@
+{
+ "tag": "데모 · 내 영상으로 만들기",
+ "title": ["처음 쓰는 사람도", "이렇게 만들어요"],
+ "subtitle": "Demo video × shorts-auto-editor",
+ "credit": "원본: 데모 영상 (make_demo_video.py로 생성)",
+ "next": "여러분은 어떤 영상으로 만들어보고 싶나요? 댓글로!",
+ "offset": 0,
+ "seg": [[1.0, 9.0], [12.0, 20.0]],
+ "subs": [
+  [1.2, 4.8, "Start with one small video you already have.", "갖고 있는 짧은 영상 하나로 시작하세요"],
+  [5.2, 8.8, "Write the subtitles once, with the time you hear them.", "들리는 시간에 맞춰 자막을 한 번만 적으면 돼요"],
+  [12.2, 15.8, "The tool cuts, stacks, and adds word cards for you.", "자르고 붙이고 단어 카드까지 알아서 넣어줘요"],
+  [16.2, 19.8, "Then it checks that every subtitle lands on real speech.", "마지막으로 자막이 말소리에 맞는지 검사해요"]
+ ],
+ "terms": [
+  [1.5, "Start", "스타트", "시작하다", "start with one video = 영상 하나로 시작하다"],
+  [5.5, "Subtitle", "서브타이틀", "자막", "write the subtitles = 자막을 쓰다"],
+  [12.5, "Stack", "스택", "쌓다, 이어 붙이다", "cuts and stacks = 자르고 이어 붙이다"],
+  [16.5, "Check", "체크", "확인하다", "it checks = 확인해준다"]
+ ]
+}
