@@ -9,8 +9,6 @@
 > Korean/English subtitles, vocabulary cards and an end card — then automatically verify that every
 > subtitle lands on actual speech.
 
-![예시 화면](docs/preview.jpg)
-
 ---
 
 ## ✨ 이런 걸 해줘요
@@ -102,10 +100,9 @@ shorts-auto-editor/
 │   ├── compact.py         # 필요한 구간만 잘라 붙이고 시간 다시 계산
 │   ├── render.py          # 세로 숏츠 렌더링 (Pillow + ffmpeg)
 │   └── verify.py          # 자막 ↔ 말소리 싱크 검사
-├── examples/
-│   ├── demo_spec.json     # 대본 예시
-│   └── make_demo_video.py # 데모 영상 생성기
-└── docs/preview.jpg
+└── examples/
+    ├── demo_spec.json     # 대본 예시
+    └── make_demo_video.py # 데모 영상 생성기
 ```
 
 ## ⚠️ 저작권 주의 (꼭 읽어주세요)
